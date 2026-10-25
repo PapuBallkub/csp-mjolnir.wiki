@@ -1,3 +1,8 @@
-Welcome to the csp-mjolnir wiki!
+# Project Name: **Government IT Procurement Discovery Platform (GIPDP)** - AI-powered TOR discovery platform
 
-- [SRS document](https://docs.google.com/document/d/1AiM2UuU1W7gtMu2Yofg83VQa5BCglzhStSGIZ_dXuJU/edit?usp=sharing)
+## Project documents:
+- [project proposal](https://docs.google.com/document/d/1nRMOItXJm4VZ1EJ0Nu1shFtxKOYxEg8Wcycthi2_reU/edit?usp=sharing)
+- [Software Requirements Specification (SRS)](https://docs.google.com/document/d/1AiM2UuU1W7gtMu2Yofg83VQa5BCglzhStSGIZ_dXuJU/edit?usp=sharing)
+
+## Keys set-up guide:
+- **GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET** : []
