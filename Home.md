@@ -5,4 +5,4 @@
 - [Software Requirements Specification (SRS)](https://docs.google.com/document/d/1AiM2UuU1W7gtMu2Yofg83VQa5BCglzhStSGIZ_dXuJU/edit?usp=sharing)
 
 ## Keys set-up guide:
-- **GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET** : []
+- **GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRET** : [Google Cloud OAuth Setup](https://github.com/PapuBallkub/csp-mjolnir/wiki/Google-Cloud-OAuth-Setup)
