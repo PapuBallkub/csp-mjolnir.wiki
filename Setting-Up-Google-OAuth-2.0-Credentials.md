@@ -1,5 +1,3 @@
-# Setting Up Google OAuth 2.0 Credentials
-
 **Last verified:** 26 October 2026
 
 ## Overview
