@@ -1,12 +1,3 @@
-Analyzed env.js:L1-107
-Analyzed .env.example:L1-120
-Analyzed package.json:L1-68
-Analyzed test-notify.js:L1-108
-
-Here is the Gmail SMTP setup guide following the same structure and style:
-
----
-
 Last verified: 26 October 2026
 
 ### Overview
