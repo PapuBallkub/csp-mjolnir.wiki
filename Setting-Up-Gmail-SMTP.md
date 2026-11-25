@@ -1,4 +1,4 @@
-Last verified: 26 October 2026
+Last verified: 26 November 2026
 
 ### Overview
 This guide explains how to configure Gmail SMTP credentials (using a Google App Password) for the GIPDP application. These credentials are required to dispatch email notifications—such as profile match digests, watchlist status/amendment alerts, and account confirmation or password reset links—from the application's backend.
@@ -49,7 +49,7 @@ Navigate to your [Google Account settings](https://myaccount.google.com/) and si
 <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/5b60ef4c-f558-4a7f-a935-c5948d7ad871" />
 
 #### Step 7: Configure the environment variables
-Open the application's `.env` file in the `csp-main\server` directory ([server/.env.example](file:///c:/Users/USER/OneDrive/%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%81%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B/csp-main/server/.env.example#L104-L120)) and configure the SMTP variables as expected by the application ([env.js](file:///c:/Users/USER/OneDrive/%E0%B9%80%E0%B8%94%E0%B8%AA%E0%B8%81%E0%B9%8C%E0%B8%97%E0%B9%87%E0%B8%AD%E0%B8%9B/csp-main/server/src/common/config/env.js#L92-L98)):
+Open `server/.env` (copied from [server/.env.example](https://github.com/PapuBallkub/csp-mjolnir/blob/main/server/.env.example)) and configure the SMTP variables as expected by [server/src/common/config/env.js](https://github.com/PapuBallkub/csp-mjolnir/blob/main/server/src/common/config/env.js):
 
 ```env
 SMTP_HOST=smtp.gmail.com
@@ -67,7 +67,7 @@ EMAIL_FROM="GIPDP Procurement Alerts <your_account@gmail.com>"
 
 #### Step 8: Verify the configuration
 - Confirm that the application can read the configured environment variables (`SMTP_USER` and `SMTP_PASS` must both be set for `isEmailConfigured` to be enabled).
-- Test the email dispatch flow by registering a new account with email confirmation, or by running the notification test script from the `csp-main\server` directory:
+- Test the email dispatch flow by registering a new account with email confirmation, or by running the notification test script from the `server/` directory:
   ```bash
   npm run test:notify -- your_recipient_email@gmail.com
   ```
